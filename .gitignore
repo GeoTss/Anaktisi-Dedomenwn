@@ -1,0 +1,7 @@
+.venv
+out
+.vscode
+.DS_Store
+trec_results.sh
+document_collection
+
